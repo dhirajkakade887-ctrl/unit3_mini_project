@@ -1,0 +1,30 @@
+{
+    "1070": {
+        "identity": [
+            "1070",
+            "1207",
+            "2007 09 21"
+        ],
+        "name": "dhiraj",
+        "department": "AIDS",
+        "contact": {
+            "address": "KPG",
+            "email": "e1@nomail.com"
+        },
+        "subjects": [
+            "Python",
+            "IDS",
+            "Maths"
+        ],
+        "marks": [
+            95,
+            89,
+            88
+        ],
+        "attendance": [
+            100,
+            98,
+            99
+        ]
+    }
+}
